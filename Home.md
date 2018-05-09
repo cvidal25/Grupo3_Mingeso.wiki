@@ -1,9 +1,16 @@
 # Sistema Web para aprendizaje de Programación
 
+1. [Equipo](#equipo)
 1. [El Problema](#el-problema)
 1. [Vision de la Solución](#vision-de-la-solución)
-1. [Características de la Solución](características-de-la-solución)
+1. [Características de la Solución](#características-de-la-solución)
 
+## Equipo
+
+* **Eduardo Bustamante**
+* **Shalini Ramchandani**
+* **Jorge Paredes**
+* **Christian Vidal**
 
 ## El problema 
 
