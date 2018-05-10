@@ -35,7 +35,8 @@ Imagen
 
 In our application we need to persist important data related to the solution that support all the requirements, for this we use a Relational Database to store it.
 
-Imagen
+
+![Diagrama Vista Despliegue](img/despliegue.png)
 
 
 ### Vista de Datos
