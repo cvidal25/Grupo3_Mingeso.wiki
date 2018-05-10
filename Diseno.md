@@ -30,11 +30,11 @@ Para garantizar que el sistema satisfaga las necesidades de los usuarios, se gen
 
 ### Vista Logica
 
-Imagen
+![Diagrama Vista Logica](img/logica.png)
 
 ### Vista Despliegue
 
-In our application we need to persist important data related to the solution that support all the requirements, for this we use a Relational Database to store it.
+
 
 
 ![Diagrama Vista Despliegue](img/despliegue.png)
@@ -46,7 +46,7 @@ In our application we need to persist important data related to the solution tha
 
 ### Diccionario
 
-For a better understanding of the diagram, here can be found the description of the most important tables and their attributes.
+Para un mejor entendimiento del diagrama, se agrega una pequeña descripcion de las tablas creadas, cabe destacar que este MER es Preliminar y puede sufrir cambios en el futuro 
 
 **Exercise:** Entity representing the users that access .
 
