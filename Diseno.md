@@ -9,7 +9,7 @@
 
 Para garantizar que el sistema satisfaga las necesidades de los usuarios, se generó un diagrama de arquitectura, que busca representar la operación e interacción entre diferentes tecnologías que serán utilizadas en el desarrollo, aclarando los flujos de los datos, que puede darse en el sistema.
 
-IMAGEN
+[Diagrama Preliminar de Arquitectura](img/arquitectura.png)
 
 
 ### Our Stack
