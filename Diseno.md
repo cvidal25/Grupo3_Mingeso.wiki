@@ -41,13 +41,6 @@ Imagen
 
 ### Vista de Datos
 
-In our application we need to persist important data related to the solution that support all the requirements, for this we use a Relational Database to store it.
-
-Imagen
-
-
-# Modelo Entidad Relación
-
 ![Diagrama MER](img/mingeso.png)
 
 ### Diccionario
