@@ -11,6 +11,7 @@
 * **Shalini Ramchandani**
 * **Jorge Paredes**
 * **Christian Vidal**
+* **Bárbara Sarmiento**
 
 ## El problema 
 
