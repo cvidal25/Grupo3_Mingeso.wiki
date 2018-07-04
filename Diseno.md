@@ -2,7 +2,6 @@
 
 1. [Diagrama de Arquitectura](#diagrama-de-arquitectura)
 1. [Vista 3+1](#vista-3+1)
-1. [Modelo Entidad Relación](#modelo-entidad-relación)
 1. [Patrones de Diseño](#patrones-de-diseño)
 
 ## Diagrama de Arquitectura
