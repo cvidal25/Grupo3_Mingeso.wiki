@@ -46,7 +46,7 @@ Para garantizar que el sistema satisfaga las necesidades de los usuarios, se gen
 
 ### Diccionario
 
-Para un mejor entendimiento del diagrama, se agrega una pequeña descripcion de las tablas creadas, cabe destacar que este MER es Preliminar y puede sufrir cambios en el futuro 
+Para un mejor entendimiento del diagrama, se agrega una pequeña descripcion de las tablas creadas.
 
 **Exercise:** Entity representing the users that access .
 
@@ -72,5 +72,5 @@ Para un mejor entendimiento del diagrama, se agrega una pequeña descripcion de 
 
 
 ## Patrones de Diseño
-*
-*
+* Strategy
+* Factory
