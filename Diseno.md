@@ -1,7 +1,7 @@
 # Diseño del Proyecto
 
 1. [Diagrama de Arquitectura](#diagrama-de-arquitectura)
-1. [Vista 3+1](#vista-3+1)
+1. [Vista 3+1](#vistas)
 1. [Patrones de Diseño](#patrones-de-diseño)
 
 ## Diagrama de Arquitectura
@@ -25,7 +25,7 @@ Para garantizar que el sistema satisfaga las necesidades de los usuarios, se gen
 
 
 
-## Vista 3+1
+## Vistas
 
 ### Vista Logica
 
