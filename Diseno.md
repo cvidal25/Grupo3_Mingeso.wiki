@@ -41,33 +41,49 @@ Para garantizar que el sistema satisfaga las necesidades de los usuarios, se gen
 
 ### Vista de Datos
 
-![Diagrama MER](img/mingeso.png)
+![Diagrama MER](img/mer.png)
 
 ### Diccionario
 
 Para un mejor entendimiento del diagrama, se agrega una pequeña descripcion de las tablas creadas.
 
-**Exercise:** Entity representing the users that access .
+**Exercise:** Entidad que almacena toda la información acerca de un ejercicio.
 
-* **title:** Number that represents the unique rol of a person, in this case, the patient.
-* **body:** Name of the patient.
-* **lenguage:** Last name of the patient.
-* **initial date:** Age of the patient.
-* **finish date:** Age of the patient.
-* **total score:** Age of the patient.
-* **input:** Age of the patient.
-* **output:** Age of the patient.
+* **body:** El cuerpo del ejercicio, es decir, el enunciado.
+* **days:** Número que representa la cantidad de días que estará disponible el enunciado
+* **difficulty:** Número que indica el grado de dificultad del ejercicio (1 = facil, 2 = intermedio, 3 = dificil)
+* **initial date:** Fecha inicial desde el cual estará disponible el ejercicio.
+* **finish date:** Representa a la última fecha que estará disponible el enunciado.
+* **input:** Almacena los inputs a probar.
+* **output:** Almacena los resultados de los inputs colocados.
+* **language:** Entero que representa el lenguaje de programación a utilizar (1 = python, 2 = java, 3 = c).
+* **published:** Booleano que indica si el ejercicio se encuentra publicado o no.
+* **total_score:** Número que representa el puntaje total del ejercicio.
+* **title:** Título del ejercicio
+* **topic:** Almacena el tópico al cual pertenece tal enunciado.
 
 
-**User:** Entity representing the users who are health professionals, who deliver services.
 
-* **username:** Number that represents the unique rol of a person, in this case, the professional.
-* **name:** Name of the professional.
-* **user type:** Last name of the professional.
+**User:** Entidad que representa al usuario del sistema, ya sea coordinador, profesor o alumno. 
+
+* **career:** Corresponde a la carrera la cual estudia o ejerce tal usuario.
+* **coordination:** Corresponde a la coordinación a la cual pertenece el usuario.
 * **email:** Age of the professional.
-* **password:** Nationality of the professional.
-* **career:** Professional title.
-* **coordination:** Date when the professional was granted his title.
+* **username:** Nombre completo del usuario.
+* **user type:** Entero que representa el tipo de usuario (1 = alumno, 2 = profesor, 3 = coordinador).
+
+**User_Excercise:** Entidad intermedia que representa los ejercicios desarrollados por alumnos.
+* **code:** Almacena el código escrito por el usuario alumno.
+* **comment_analysis:** Booleano que indica si hay suficientes comentarios o no.
+* **invalid_variables:** Almacena las variables que no son consideradas válidas según las buenas prácticas de programación.
+* **main_body_analysis:** Booleano que indica si el código contiene las porciones principales de un código según las buenas prácticas de programación
+* **date_resolution:** Fecha en que el alumno envió el desarrollo del ejercicio.
+* **user_output:** El output o salida generada por el código enviado por el usuario alumno.
+* **score:** Número que representa el puntaje calculado a partir del output del usuario.
+* **solving_time:** Tiempo que se demora el usuario en resolver el enunciado.
+* **indentation_analysis:** Booleano que indica si el código se encuentra debidamente indentado.
+* **user_id:** Llave foránea que corresponde al usuario que resolvió el enunciado.
+* **exercise_id:** Llave foránea que corresponde el ejercicio resuelto. 
 
 
 ## Patrones de Diseño
