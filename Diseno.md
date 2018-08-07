@@ -3,6 +3,7 @@
 1. [Diagrama de Arquitectura](#diagrama-de-arquitectura)
 1. [Vista 3+1](#vistas)
 1. [Patrones de Diseño](#patrones-de-diseño)
+1. Heurísticas de Nielsen(#heuristica-de-nielsen)  
 
 ## Diagrama de Arquitectura
 
@@ -89,3 +90,15 @@ Para un mejor entendimiento del diagrama, se agrega una pequeña descripcion de 
 ## Patrones de Diseño
 * Strategy
 * Factory
+
+## Heuristica de Nielsen 
+
+* Visibilidad del estado del sistema.
+* Utilizar el lenguaje de los usuarios.
+* Control y libertad para el usuario.
+* Prevención de errores.
+* Minimizar la carga de la memoria del usuario.
+* Diálogos estéticos y diseño minimalista.
+* Ayudar a los usuarios a reconocer, diagnosticar y recuperarse de los errores
+ 
+
